@@ -6,6 +6,12 @@
 
 (nothing yet)
 
+## 4.26.2
+
+_Automated release: version and notes generated from pull requests merged since 4.26.1._
+
+- Initial commit
+
 ## 4.26.1
 
 _Automated release: version and notes generated from pull requests merged since 4.26.0._
